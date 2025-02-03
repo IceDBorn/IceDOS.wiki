@@ -1,5 +1,3 @@
-# Monitors
-
 ## Hyprland
 
 In a terminal, run:
@@ -77,7 +75,7 @@ Controls the size of text and elements on the screen. If you're not sure what to
 
 Controls the rotation of the monitor in degrees. If you have a vertical monitor, you would set this to `90` or `270`, otherwise leave it at `0`.
 
-### tenBit
+#### tenBit
 
 Enables 10-bit (30-bit) color support for the monitor.
 
