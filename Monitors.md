@@ -43,9 +43,9 @@ tenBit = false
 
 To add another monitor, copy the code above, leave a newline space in-between, paste it, and edit it with the other monitor's settings.
 
-## Tips
-
-- If you have multiple monitors, the monitor you place first in the config.toml will be considered your "primary" monitor, whenever that concept is needed.
+> [!TIP]
+>
+> If you have multiple monitors, the monitor you place first in the config.toml will be considered your "primary" monitor, whenever that concept is needed.
 
 ## Options
 
@@ -57,7 +57,9 @@ Name of the physical connection adapter.
 
 Your preferred resolution, in the format `WIDTHxHEIGHT`.
 
-Tip: We strongly advise to use your monitor's native resolution.
+> [!TIP]
+>
+> We strongly advise to use your monitor's native resolution.
 
 ### refreshRate
 
