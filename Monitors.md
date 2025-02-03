@@ -1,0 +1,86 @@
+# Monitors
+
+## Hyprland
+
+In a terminal, run:
+
+```sh
+hyprctl monitors
+```
+
+## Gnome
+
+First, configure your monitors exactly how you want them in `Settings > Displays`. Don't forget to apply your changes.
+
+Then, in a terminal, run:
+
+```sh
+gnome-randr
+```
+
+For the following output:
+
+```
+logical monitor 0:
+x: 0, y: 0, scale: 1, rotation: normal, primary: yes
+associated physical monitors:
+  DP-1 XXX MODEL SERIAL
+
+DP-1 XXX MODEL SERIAL
+  1920x1080@144 1920x1080 144* [x1.00+, x1.25, x1.51, x1.74, x2.00, x2.29, x2.50, x2.76, x3.08, x3.20, x3.48]
+```
+
+You would do:
+
+```
+[[icedos.hardware.monitors]]
+name = "DP-1"
+resolution = "1920x1080"
+refreshRate = 144
+position = "0x0"
+scaling = 1
+rotation = 0
+tenBit = false
+```
+
+To add another monitor, copy the code above, leave a newline space in-between, paste it, and edit it with the other monitor's settings.
+
+## Tips
+
+- If you have multiple monitors, the monitor you place first
+
+## Options
+
+### name
+
+Name of the physical connection adapter.
+
+### resolution
+
+Your preferred resolution, in the format `WIDTHxHEIGHT`.
+
+Tip: We strongly advise to use your monitor's native resolution.
+
+### refreshRate
+
+Your preferred refresh rate, to a precision of 2 decimal points. If your monitor reports a fractional refresh rate, for example `164.9` or `164.90` or `164.900`, you should put in `164.90` here.
+
+### position
+
+The position of the monitor, relative to the top left of your primary monitor.
+
+### scaling
+
+Controls the size of text and elements on the screen. If you're not sure what to use, leave it at `1`.
+
+### rotation
+
+Controls the rotation of the monitor in degrees. If you have a vertical monitor, you would set this to `90` or `270`, otherwise leave it at `0`.
+
+### tenBit
+
+Enables 10-bit (30-bit) color support for the monitor.
+
+> [!CAUTION]
+>
+> Currently not supported by the vast majority of apps. Will prevent you from screensharing in Hyprland in most cases.
