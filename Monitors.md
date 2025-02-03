@@ -71,7 +71,7 @@ The position of the monitor, relative to the top left of your primary monitor.
 
 ### scaling
 
-Controls the size of text and elements on the screen. If you're not sure what to use, leave it at `1`.
+Controls the size of text and elements on the screen. This is the percentage of the zoom, divided by 100, so to achieve a `125%` zoom, you would put in `1.25`. If you're not sure what to use, leave it at `1`, which is `100%`.
 
 ### rotation
 
