@@ -45,7 +45,7 @@ To add another monitor, copy the code above, leave a newline space in-between, p
 
 ## Tips
 
-- If you have multiple monitors, the monitor you place first
+- If you have multiple monitors, the monitor you place first in the config.toml will be considered your "primary" monitor, whenever that concept is needed.
 
 ## Options
 
