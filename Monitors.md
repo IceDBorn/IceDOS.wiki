@@ -67,7 +67,7 @@ Your preferred refresh rate, to a precision of 2 decimal points. If your monitor
 
 ### position
 
-The position of the monitor, relative to the top left of your primary monitor.
+The position of the monitor, relative to the top left of your primary monitor. If you have two `1920x1080` monitors, and you want to have one in the center and one to the right, you would use `0x0` for the center one, and `1920x0` for the right one. Negative numbers can be used to position a monitor to the left, or the top of your primary one.
 
 ### scaling
 
