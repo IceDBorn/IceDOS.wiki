@@ -25,7 +25,7 @@ associated physical monitors:
   DP-1 XXX MODEL SERIAL
 
 DP-1 XXX MODEL SERIAL
-  1920x1080@144 1920x1080 144* [x1.00+, x1.25, x1.51, x1.74, x2.00, x2.29, x2.50, x2.76, x3.08, x3.20, x3.48]
+  1920x1080@144 1920x1080 144* [x1.00+, x1.25, x1.51, x1.74, x2.00, x2.29, x2.50]
 ```
 
 You would do:
