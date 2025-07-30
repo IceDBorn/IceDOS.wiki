@@ -7,7 +7,7 @@ The script sets several environment variables that affect how the game or applic
 - `PROTON_ENABLE_HIDRAW`: Enables or disables HIDRAW support for proton
 - `PROTON_ENABLE_WAYLAND`: Enables or disables Wayland support for proton
 - `PROTON_PREFER_SDL`: Enables or disables SDL rendering for proton
-- `PROTON_USE_WOW64`: Enables or disables 32bit emulation under 64bit for proton
+- `PROTON_USE_WOW64`: Enables or disables 32-bit emulation under 64-bit for proton
 - `PROTON_USE_NTSYNC`: Enables or disables NTSync for proton
 - `PROTON_FSR4_UPGRADE`: Enables or disables FSR4 upgrade for proton
 - `SteamDeck`: Enables or disables Steam Deck configuration for games
@@ -29,7 +29,7 @@ The script accepts several command-line arguments to modify its behavior. These 
 - `--no-sdl`: Disables sdl rendering
 - `--no-wayland`: Disables wayland
 - `--no-ntsync`: Disables ntsync
-- `--no-wow64`: Disables 32bit emulation
+- `--no-wow64`: Disables 32-bit emulation, you'll need 32-bit libraries
 
 ### Example Usage
 
