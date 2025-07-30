@@ -8,11 +8,11 @@ The script sets several environment variables that affect how the game or applic
 - `PROTON_ENABLE_WAYLAND`: Enables or disables Wayland support for proton
 - `PROTON_PREFER_SDL`: Enables or disables SDL rendering for proton
 - `PROTON_USE_WOW64`: Enables or disables 32bit emulation under 64bit for proton
-- `PROTON_USE_NTSYNC`: Enables or disables ntsync for proton
+- `PROTON_USE_NTSYNC`: Enables or disables NTSync for proton
 - `PROTON_FSR4_UPGRADE`: Enables or disables FSR4 upgrade for proton
-- `SteamDeck`: Enables or disables steam deck configuration for games
+- `SteamDeck`: Enables or disables Steam Deck configuration for games
 - `GAMESCOPE_ARGS`: Sets additional arguments for gamescope
-- `SDL`: Enables the sdl backend for gamescope
+- `SDL`: Enables the SDL backend for gamescope
 
 ### Command-Line Arguments
 
