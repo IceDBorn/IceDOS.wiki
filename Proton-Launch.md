@@ -12,7 +12,7 @@ The script sets several environment variables that affect how the game or applic
 - `PROTON_FSR4_UPGRADE`: Enables or disables FSR4 upgrade for proton
 - `SteamDeck`: Enables or disables steam deck configuration for games
 - `GAMESCOPE_ARGS`: Sets additional arguments for gamescope
-- `SDL`: Enables the SDL backend for gamescope
+- `SDL`: Enables the sdl backend for gamescope
 
 ### Command-Line Arguments
 
