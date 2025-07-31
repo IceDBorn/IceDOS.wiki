@@ -4,6 +4,7 @@ This script is designed to run games or applications with specific settings and 
 
 The script sets several environment variables that affect how the game or application runs. These include:
 
+- `PROTON_ENABLE_HDR`: Enables or disables HDR, disabled by default
 - `PROTON_ENABLE_HIDRAW`: Enables or disables HIDRAW support for proton, disabled by default
 - `PROTON_ENABLE_WAYLAND`: Enables or disables Wayland support for proton, enabled by default
 - `PROTON_PREFER_SDL`: Enables or disables SDL rendering for proton, enabled by default
