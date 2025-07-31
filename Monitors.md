@@ -1,23 +1,12 @@
-## Hyprland
-
 In a terminal, run:
 
 ```sh
-hyprctl monitors
+icedos displays info
 ```
 
-## Gnome
+For the following outputs:
 
-First, configure your monitors exactly how you want them in `Settings > Displays`. Don't forget to apply your changes.
-
-Then, in a terminal, run:
-
-```sh
-gnome-randr
-```
-
-For the following output:
-
+#### Gnome
 ```
 logical monitor 0:
 x: 0, y: 0, scale: 1, rotation: normal, primary: yes
@@ -27,9 +16,31 @@ associated physical monitors:
 DP-1 XXX MODEL SERIAL
   1920x1080@144 1920x1080 144* [x1.00+, x1.25, x1.51, x1.74, x2.00, x2.29, x2.50]
 ```
-
+#### Hyprland
+```
+Monitor DP-1 (ID 0):
+	1920x1080@144.00101 at 7280x200
+	description: ASUSTek COMPUTER INC MG248 K4LMQS100269
+	make: ASUSTek COMPUTER INC
+	model: MG248
+	serial: K4LMQS100269
+	active workspace: 11 (11)
+	special workspace: 0 ()
+	reserved: 0 43 0 0
+	scale: 1.00
+	transform: 0
+	focused: no
+	dpmsStatus: 1
+	vrr: false
+	solitary: 0
+	activelyTearing: false
+	directScanoutTo: 0
+	disabled: false
+	currentFormat: XRGB8888
+	mirrorOf: none
+	availableModes: 1920x1080@60.00Hz 1920x1080@144.00Hz 1920x1080@119.98Hz 1920x1080@99.93Hz 1920x1080@84.91Hz 1920x1080@60.00Hz 1920x1080@59.94Hz 1920x1080@50.00Hz 1680x1050@59.95Hz 1280x1024@75.03Hz 1280x1024@60.02Hz 1440x900@59.89Hz 1280x960@60.00Hz 1280x800@59.81Hz 1152x864@75.00Hz 1280x720@60.00Hz 1280x720@60.00Hz 1280x720@59.94Hz 1280x720@50.00Hz 1024x768@75.03Hz 1024x768@70.07Hz 1024x768@60.00Hz 832x624@74.55Hz 800x600@75.00Hz 800x600@72.19Hz 800x600@60.32Hz 800x600@56.25Hz 720x576@50.00Hz 720x576@50.00Hz 720x480@60.00Hz 720x480@60.00Hz 720x480@59.94Hz 720x480@59.94Hz 640x480@75.00Hz 640x480@66.67Hz 640x480@60.00Hz 640x480@59.94Hz 640x480@59.94Hz 720x400@70.08Hz
+```
 You would do:
-
 ```
 [[icedos.hardware.monitors]]
 name = "DP-1"
