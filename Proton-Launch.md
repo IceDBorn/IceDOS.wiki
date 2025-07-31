@@ -29,7 +29,7 @@ The script accepts several command-line arguments to modify its behavior. These 
 - `--no-sdl`: Disables sdl rendering
 - `--no-wayland`: Disables wayland
 - `--no-ntsync`: Disables ntsync
-- `--no-wow64`: Disables 32-bit emulation, you'll need 32-bit libraries
+- `--no-wow64`: Disables 32-bit emulation, requires 32-bit libraries
 
 ### Example Usage
 
